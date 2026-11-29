@@ -1,3 +1,74 @@
 [
-  {"src": "", "alt": "Opis zdjęcia", "place": "Bielsko-Biała, 2025", "kategoria": "Portrety"}
+ {
+  "src": "/podglad/portrety.svg",
+  "alt": "Zaślepka podglądu: Portrety",
+  "place": "Podgląd, Portrety",
+  "kategoria": "Portrety",
+  "width": 800,
+  "height": 1000
+ },
+ {
+  "src": "/podglad/koncerty.svg",
+  "alt": "Zaślepka podglądu: Koncerty",
+  "place": "Podgląd, Koncerty",
+  "kategoria": "Koncerty",
+  "width": 1000,
+  "height": 700
+ },
+ {
+  "src": "/podglad/sport.svg",
+  "alt": "Zaślepka podglądu: Sport",
+  "place": "Podgląd, Sport",
+  "kategoria": "Sport",
+  "width": 1000,
+  "height": 750
+ },
+ {
+  "src": "/podglad/reportaz.svg",
+  "alt": "Zaślepka podglądu: Reportaż",
+  "place": "Podgląd, Reportaż",
+  "kategoria": "Reportaż",
+  "width": 800,
+  "height": 900
+ },
+ {
+  "src": "/podglad/street.svg",
+  "alt": "Zaślepka podglądu: Street",
+  "place": "Podgląd, Street",
+  "kategoria": "Street",
+  "width": 900,
+  "height": 1100
+ },
+ {
+  "src": "/podglad/dokumenty.svg",
+  "alt": "Zaślepka podglądu: Dokumenty społeczne",
+  "place": "Podgląd, Dokumenty społeczne",
+  "kategoria": "Dokumenty społeczne",
+  "width": 1000,
+  "height": 700
+ },
+ {
+  "src": "/podglad/produkty.svg",
+  "alt": "Zaślepka podglądu: Produkty",
+  "place": "Podgląd, Produkty",
+  "kategoria": "Produkty",
+  "width": 800,
+  "height": 800
+ },
+ {
+  "src": "/podglad/wnetrza.svg",
+  "alt": "Zaślepka podglądu: Wnętrza",
+  "place": "Podgląd, Wnętrza",
+  "kategoria": "Wnętrza",
+  "width": 1000,
+  "height": 800
+ },
+ {
+  "src": "/podglad/moda.svg",
+  "alt": "Zaślepka podglądu: Moda i lookbook",
+  "place": "Podgląd, Moda i lookbook",
+  "kategoria": "Moda i lookbook",
+  "width": 800,
+  "height": 1100
+ }
 ]
