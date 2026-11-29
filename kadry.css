@@ -20,3 +20,6 @@
 .nav-logo, .nav-phone { text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 .hero-aside .feat-link { padding: 14px 24px; border: 1px solid var(--accent, #c8a352); border-radius: 999px; background: var(--accent, #c8a352); color: #0d0d0d; font-weight: 700; letter-spacing: .12em; transition: transform .2s, background .2s; }
 .hero-aside .feat-link:hover { transform: translateY(-2px); background: #fff; border-color: #fff; }
+
+/* Ukryte sekcje: Wybrana realizacja (#work) i Wybrane prace (.work) */
+#work, .work { display: none !important; }

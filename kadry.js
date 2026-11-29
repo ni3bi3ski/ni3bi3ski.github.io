@@ -49,6 +49,10 @@
         }).join('') + '</div>';
       anchor.parentNode.insertBefore(sec, anchor);
 
+      Array.prototype.forEach.call(document.querySelectorAll('a[href="#work"]'), function (a) {
+        a.setAttribute('href', '#kadry');
+      });
+
       var przyciski = sec.querySelectorAll('.kadry-filtr');
       var figury = sec.querySelectorAll('.kadry-grid figure');
       Array.prototype.forEach.call(przyciski, function (b) {
