@@ -7,19 +7,8 @@
 .kadry-grid figcaption { position: absolute; left: 12px; bottom: 10px; font-size: 12px; letter-spacing: .1em; color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.7); opacity: 0; transition: opacity .3s; }
 .kadry-grid figure:hover figcaption, .kadry-grid figure:focus-within figcaption { opacity: 1; }
 
-/* Filtry kategorii galerii */
-.kadry-filtry { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 28px; }
-.kadry-filtr { padding: 8px 16px; border: 1px solid var(--border); border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 13px; letter-spacing: .08em; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
-.kadry-filtr:hover { border-color: var(--accent, #c8a352); }
-.kadry-filtr[aria-pressed="true"] { background: var(--accent, #c8a352); border-color: var(--accent, #c8a352); color: #0d0d0d; font-weight: 700; }
-.kadry-filtr:focus-visible { outline: 2px solid var(--accent, #c8a352); outline-offset: 2px; }
-.kadry-grid figure[hidden] { display: none; }
-
 /* Hero: kontrast menu i przycisk CTA */
 .nav-links a { color: #f2f2ee; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 .nav-logo, .nav-phone { text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 .hero-aside .feat-link { padding: 14px 24px; border: 1px solid var(--accent, #c8a352); border-radius: 999px; background: var(--accent, #c8a352); color: #0d0d0d; font-weight: 700; letter-spacing: .12em; transition: transform .2s, background .2s; }
 .hero-aside .feat-link:hover { transform: translateY(-2px); background: #fff; border-color: #fff; }
-
-/* Ukryte sekcje: Wybrana realizacja (#work) i Wybrane prace (.work) */
-#work, .work { display: none !important; }
