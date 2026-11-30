@@ -23,6 +23,7 @@
 .nav-logo,.nav-phone{text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .hero-aside .feat-link{padding:14px 24px;border:1px solid var(--accent,#c8a352);border-radius:999px;background:var(--accent,#c8a352);color:#0d0d0d;font-weight:700;letter-spacing:.12em;transition:transform .2s,background .2s}
 .hero-aside .feat-link:hover{transform:translateY(-2px);background:#fff;border-color:#fff}
+#cur{z-index:10001}
 body #kadry-lightbox{box-sizing:border-box;position:fixed;inset:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:rgba(6,6,6,.96);color:#e8e6e0;overflow:hidden}
 body #kadry-lightbox[open]{display:flex;align-items:center;justify-content:center;animation:lb-in .2s ease-out both}
 body #kadry-lightbox::backdrop{background:#000}

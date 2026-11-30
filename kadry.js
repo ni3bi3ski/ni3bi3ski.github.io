@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var V = '20261130c';
+  var V = '20261130d';
   var modules = ['kadry-data.js', 'kadry-gallery.js', 'kadry-hero.js', 'opinion-dialog.js'];
   var css = document.createElement('link');
   css.rel = 'stylesheet';
