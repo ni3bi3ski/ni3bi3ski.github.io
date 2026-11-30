@@ -88,14 +88,14 @@ function esc(s) {
     requestAnimationFrame(loop);
   })();
 
-  document.querySelectorAll('a, button, input, textarea').forEach(el => {
-    el.addEventListener('mouseenter', () => cur.classList.add('on-link'));
-    el.addEventListener('mouseleave', () => cur.classList.remove('on-link'));
+  // Obsługa na poziomie dokumentu: działa też dla elementów dodanych po załadowaniu strony
+  // (pasek cookies, galeria, przycisk opinii).
+  document.addEventListener('mouseover', e => {
+    const t = e.target instanceof Element ? e.target : null;
+    cur.classList.toggle('on-link', !!(t && t.closest('a, button, input, textarea')));
+    cur.classList.toggle('on-img', !!(t && t.tagName === 'IMG'));
   });
-  document.querySelectorAll('img').forEach(el => {
-    el.addEventListener('mouseenter', () => cur.classList.add('on-img'));
-    el.addEventListener('mouseleave', () => cur.classList.remove('on-img'));
-  });
+  document.documentElement.addEventListener('mouseleave', () => cur.classList.remove('on-link', 'on-img'));
 })();
 
 /* ---------- NAV — mobile toggle ---------- */
