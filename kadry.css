@@ -20,3 +20,5 @@
 .nav-logo,.nav-phone{text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .hero-aside .feat-link{padding:14px 24px;border:1px solid var(--accent,#c8a352);border-radius:999px;background:var(--accent,#c8a352);color:#0d0d0d;font-weight:700;letter-spacing:.12em;transition:transform .2s,background .2s}
 .hero-aside .feat-link:hover{transform:translateY(-2px);background:#fff;border-color:#fff}
+body #opinion-dialog{position:fixed;inset:auto 24px 24px auto;margin:0;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px)}
+@media(max-width:600px){body #opinion-dialog{inset:auto 16px 16px auto;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px)}}
