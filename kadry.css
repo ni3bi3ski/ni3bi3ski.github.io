@@ -20,16 +20,36 @@
 .nav-logo,.nav-phone{text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .hero-aside .feat-link{padding:14px 24px;border:1px solid var(--accent,#c8a352);border-radius:999px;background:var(--accent,#c8a352);color:#0d0d0d;font-weight:700;letter-spacing:.12em;transition:transform .2s,background .2s}
 .hero-aside .feat-link:hover{transform:translateY(-2px);background:#fff;border-color:#fff}
-body #opinion-dialog{position:fixed;inset:auto 24px 24px auto;margin:0;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px)}
-@media(max-width:600px){body #opinion-dialog{inset:auto 16px 16px auto;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px)}}
-body #opinion-dialog{transform-origin:bottom right;box-shadow:0 20px 70px rgba(0,0,0,.55)}
-body #opinion-dialog[open]{animation:opinion-pop-in .46s cubic-bezier(.22,1,.36,1) both}
-body #opinion-dialog[open]::backdrop{animation:opinion-backdrop-in .3s ease-out both}
-@keyframes opinion-pop-in{0%{opacity:0;transform:translateY(48px) scale(.9)}75%{opacity:1;transform:translateY(-4px) scale(1.005)}100%{opacity:1;transform:translateY(0) scale(1)}}
-@keyframes opinion-backdrop-in{from{background-color:rgba(0,0,0,0)}to{background-color:rgba(0,0,0,.78)}}
-@media(prefers-reduced-motion:reduce){body #opinion-dialog[open],body #opinion-dialog[open]::backdrop{animation:none}}
-body #opinion-open{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:9998;margin:0;min-height:48px;max-width:calc(100vw - 48px);padding:14px 24px;border:1px solid var(--accent,#c8a352);border-radius:999px;background:var(--accent,#c8a352);color:#0d0d0d;box-shadow:0 8px 28px rgba(0,0,0,.4);font-family:inherit;font-weight:700;cursor:pointer;opacity:1;visibility:visible;transform:none;animation:opinion-pop-in .46s cubic-bezier(.22,1,.36,1) backwards;transition:background .2s,box-shadow .2s}
-body #opinion-open:hover{background:#fff;box-shadow:0 10px 32px rgba(0,0,0,.5)}
+body #opinion-open{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:9998;display:inline-flex;align-items:center;justify-content:center;gap:9px;width:auto;max-width:calc(100vw - 48px);min-height:44px;margin:0;padding:11px 16px;border:1px solid rgba(255,255,255,.2);border-radius:8px;background:#161616;color:#e8e6e0;box-shadow:0 4px 16px rgba(0,0,0,.22);font-family:inherit;font-size:13px;font-weight:500;line-height:20px;letter-spacing:0;text-transform:none;text-decoration:none;cursor:pointer;opacity:1;visibility:visible;transform:none;animation:opinion-enter .22s ease-out backwards;transition:border-color .18s,color .18s,background .18s}
+body #opinion-open::before{content:'';display:block;flex:0 0 16px;width:16px;height:16px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6 4V6a2 2 0 0 1 2-2Z' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+body #opinion-open:hover{background:#1b1b1b;color:var(--accent,#c8a352);border-color:var(--accent,#c8a352)}
+body #opinion-open:focus-visible{outline:2px solid var(--accent,#c8a352);outline-offset:4px}
 body:has(#cookie-bar) #opinion-open{bottom:calc(240px + env(safe-area-inset-bottom,0px))}
-@media(max-width:600px){body #opinion-open{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 32px);padding:12px 20px}}
-@media(prefers-reduced-motion:reduce){body #opinion-open{animation:none;transition:none}}
+body #opinion-dialog{box-sizing:border-box;position:fixed;inset:auto 24px calc(24px + env(safe-area-inset-bottom,0px)) auto;width:420px;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px - env(safe-area-inset-bottom,0px));margin:0;padding:46px 24px 24px;border:1px solid rgba(255,255,255,.17);border-radius:12px;background:#111;color:#e8e6e0;box-shadow:0 12px 40px rgba(0,0,0,.35);transform-origin:bottom right;overflow:auto;cursor:auto}
+body #opinion-dialog[open]{animation:opinion-enter .24s cubic-bezier(.2,.7,.3,1) both}
+body #opinion-dialog::backdrop{background:rgba(0,0,0,.18)}
+body #opinion-dialog[open]::backdrop{animation:opinion-shade .2s ease-out both}
+body #opinion-dialog #testimonial-intro,body #opinion-dialog #testimonial-form{opacity:1!important;visibility:visible!important;transform:none!important}
+body #opinion-dialog .testimonial-form-wrap{display:block;max-width:none;margin:0}
+body #opinion-dialog .testimonial-form-intro{margin:0 0 20px}
+body #opinion-dialog .sec-label{margin:0 0 10px;font-size:10px;letter-spacing:.12em;color:var(--muted,#aaa)}
+body #opinion-dialog .testimonial-form-title{margin:0 0 10px;font-size:24px;line-height:1.2;letter-spacing:-.02em;font-weight:500}
+body #opinion-dialog .testimonial-form-text{margin:0;color:#b2b0aa;font-size:13px;line-height:1.6}
+body #opinion-dialog .testimonial-form{display:grid;gap:12px;margin:0}
+body #opinion-dialog .form-grid{display:grid;grid-template-columns:1fr;gap:12px}
+body #opinion-dialog .testimonial-form label:not(.check){display:grid;gap:6px}
+body #opinion-dialog .testimonial-form label:not(.check)>span{font-size:11px;letter-spacing:.02em;text-transform:none;color:#bdbbb5}
+body #opinion-dialog input:not([type=checkbox]),body #opinion-dialog textarea{box-sizing:border-box;width:100%;min-width:0;margin:0;padding:10px 12px;border:1px solid #363636;border-radius:6px;background:#181818;color:#eee;font:inherit;font-size:14px;line-height:1.4;cursor:text}
+body #opinion-dialog input:focus-visible,body #opinion-dialog textarea:focus-visible{outline:1px solid var(--accent,#c8a352);outline-offset:1px}
+body #opinion-dialog textarea{height:96px;min-height:80px;resize:vertical}
+body #opinion-dialog .check{display:flex;align-items:flex-start;gap:9px;font-size:11px;line-height:1.5;color:#b2b0aa;letter-spacing:0;text-transform:none}
+body #opinion-dialog input[type=checkbox]{flex-shrink:0;width:16px;height:16px;margin:2px 0 0;accent-color:var(--accent,#c8a352);cursor:pointer}
+body #opinion-dialog .testimonial-submit{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;margin:4px 0 0;padding:11px 16px;border:1px solid #454545;border-radius:6px;background:#202020;color:#e8e6e0;font:inherit;font-size:13px;letter-spacing:0;text-transform:none;cursor:pointer}
+body #opinion-dialog .testimonial-submit:hover{border-color:var(--accent,#c8a352);color:var(--accent,#c8a352)}
+body #opinion-dialog .testimonial-legal{margin:0;font-size:11px;line-height:1.5;color:#aaa}
+body #opinion-dialog .opinion-close{top:4px;right:4px;color:#aaa;font-size:24px;cursor:pointer}
+body #opinion-dialog .opinion-close:hover{color:#fff}
+@keyframes opinion-enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes opinion-shade{from{background:rgba(0,0,0,0)}to{background:rgba(0,0,0,.18)}}
+@media(max-width:600px){body #opinion-open{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 32px)}body #opinion-dialog{inset:auto 16px calc(16px + env(safe-area-inset-bottom,0px)) auto;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px - env(safe-area-inset-bottom,0px));padding:44px 20px 20px}}
+@media(prefers-reduced-motion:reduce){body #opinion-open,body #opinion-dialog[open],body #opinion-dialog[open]::backdrop{animation:none;transition:none}}
