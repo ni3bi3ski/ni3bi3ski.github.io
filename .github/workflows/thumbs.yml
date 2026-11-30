@@ -2,6 +2,11 @@ name: Generate thumbnails
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - DSC06720-2.jpg
+      - tools/make-thumbs.py
 
 permissions:
   contents: write
@@ -20,6 +25,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add kadry kadry.json
-          git diff --cached --quiet || git commit -m "Generate gallery thumbnails"
-          git push
+          git add kadry kadry.json img
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate gallery thumbnails"
+            git pull --rebase origin main
+            git push
+          fi
