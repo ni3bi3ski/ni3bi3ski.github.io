@@ -1,8 +1,8 @@
 (function () {
   'use strict';
-  var V = '20261130e';
-  var styles = ['kadry.css', 'kadry-reviews.css'];
-  var modules = ['kadry-data.js', 'kadry-gallery.js', 'kadry-hero.js', 'opinion-dialog.js', 'kadry-reviews.js'];
+  var V = '20261130f';
+  var styles = ['kadry.css', 'kadry-reviews.css', 'kadry-sheet.css'];
+  var modules = ['kadry-data.js', 'kadry-gallery.js', 'kadry-hero.js', 'opinion-dialog.js', 'kadry-reviews.js', 'kadry-sheet.js'];
   styles.forEach(function (file) {
     var css = document.createElement('link');
     css.rel = 'stylesheet';
