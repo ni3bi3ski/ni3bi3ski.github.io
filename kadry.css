@@ -28,3 +28,8 @@ body #opinion-dialog[open]::backdrop{animation:opinion-backdrop-in .3s ease-out 
 @keyframes opinion-pop-in{0%{opacity:0;transform:translateY(48px) scale(.9)}75%{opacity:1;transform:translateY(-4px) scale(1.005)}100%{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes opinion-backdrop-in{from{background-color:rgba(0,0,0,0)}to{background-color:rgba(0,0,0,.78)}}
 @media(prefers-reduced-motion:reduce){body #opinion-dialog[open],body #opinion-dialog[open]::backdrop{animation:none}}
+body #opinion-open{position:fixed;right:24px;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:9998;margin:0;min-height:48px;max-width:calc(100vw - 48px);padding:14px 24px;border:1px solid var(--accent,#c8a352);border-radius:999px;background:var(--accent,#c8a352);color:#0d0d0d;box-shadow:0 8px 28px rgba(0,0,0,.4);font-family:inherit;font-weight:700;cursor:pointer;opacity:1;visibility:visible;transform:none;animation:opinion-pop-in .46s cubic-bezier(.22,1,.36,1) backwards;transition:background .2s,box-shadow .2s}
+body #opinion-open:hover{background:#fff;box-shadow:0 10px 32px rgba(0,0,0,.5)}
+body:has(#cookie-bar) #opinion-open{bottom:calc(240px + env(safe-area-inset-bottom,0px))}
+@media(max-width:600px){body #opinion-open{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 32px);padding:12px 20px}}
+@media(prefers-reduced-motion:reduce){body #opinion-open{animation:none;transition:none}}
