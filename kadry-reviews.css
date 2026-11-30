@@ -1,0 +1,18 @@
+.reviews-solo>#opinie{display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start;padding:clamp(32px,4vw,56px) clamp(20px,4vw,64px)}
+.reviews-solo>#opinie .testimonials-head{margin:0}
+.reviews-solo>#opinie .testimonials-head .sec-title{font-size:clamp(28px,3vw,44px)}
+.reviews-solo>#opinie .testimonials-grid{display:flex;gap:12px;margin:0;padding:0 0 12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--faint) transparent}
+.reviews-solo>#opinie .testimonials-grid:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.reviews-solo>#opinie .testimonial-card{flex:0 0 min(380px,86%);min-height:200px;scroll-snap-align:start;opacity:1;transform:none}
+.reviews-solo>#opinie .t-quote{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:7;line-clamp:7;overflow:hidden;margin-bottom:12px}
+.reviews-solo>#opinie .is-open .t-quote{display:block;overflow:visible}
+.reviews-more{align-self:flex-start;margin:0 0 20px;padding:0;border:0;border-bottom:1px solid transparent;background:transparent;color:var(--accent);font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:border-color var(--t)}
+.reviews-more:hover{border-bottom-color:var(--accent)}
+.reviews-more[hidden]{display:none}
+.reviews-nav{display:flex;gap:8px;margin-top:24px}
+.reviews-nav[hidden]{display:none}
+.reviews-arrow{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:0;padding:0;border:1px solid var(--faint);border-radius:50%;background:transparent;color:var(--text);transition:border-color var(--t),color var(--t),opacity var(--t)}
+.reviews-arrow:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+.reviews-arrow:disabled{opacity:.35}
+@media(max-width:900px){.reviews-solo>#opinie{grid-template-columns:1fr;gap:20px}}
+@media(prefers-reduced-motion:reduce){.reviews-solo>#opinie .testimonials-grid{scroll-behavior:auto}}
