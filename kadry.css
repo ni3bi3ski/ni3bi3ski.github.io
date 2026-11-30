@@ -22,3 +22,9 @@
 .hero-aside .feat-link:hover{transform:translateY(-2px);background:#fff;border-color:#fff}
 body #opinion-dialog{position:fixed;inset:auto 24px 24px auto;margin:0;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px)}
 @media(max-width:600px){body #opinion-dialog{inset:auto 16px 16px auto;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px)}}
+body #opinion-dialog{transform-origin:bottom right;box-shadow:0 20px 70px rgba(0,0,0,.55)}
+body #opinion-dialog[open]{animation:opinion-pop-in .46s cubic-bezier(.22,1,.36,1) both}
+body #opinion-dialog[open]::backdrop{animation:opinion-backdrop-in .3s ease-out both}
+@keyframes opinion-pop-in{0%{opacity:0;transform:translateY(48px) scale(.9)}75%{opacity:1;transform:translateY(-4px) scale(1.005)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes opinion-backdrop-in{from{background-color:rgba(0,0,0,0)}to{background-color:rgba(0,0,0,.78)}}
+@media(prefers-reduced-motion:reduce){body #opinion-dialog[open],body #opinion-dialog[open]::backdrop{animation:none}}
